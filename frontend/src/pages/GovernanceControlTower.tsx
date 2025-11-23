@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { getAuditLogs, getDecisionsSummary, getBiasAlertsCount } from '../lib/supabase';
 import type { AuditLog } from '../lib/supabase';
 
-export default function GovernanceControlTower({ userId }: { userId: string }) {
+export default function GovernanceControlTower({ userId: _userId }: { userId: string }) {
   const [summary, setSummary] = useState<{
     totalEvents: number;
     approvals: number;

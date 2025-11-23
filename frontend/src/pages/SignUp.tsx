@@ -39,7 +39,7 @@ export default function SignUp() {
     setLoading(true);
 
     try {
-      const { data, error } = await signUp(email, password);
+      const { error } = await signUp(email, password);
       
       if (error) {
         // More detailed error messages

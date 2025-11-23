@@ -297,7 +297,12 @@ function ProfileField({
       <label className="block text-sm font-medium text-gray-700 mb-1.5 flex items-center gap-1">
         {label}
         {tooltip && (
-          <Info className="w-3 h-3 text-gray-400" title={tooltip} />
+          <div className="group relative">
+            <Info className="w-3 h-3 text-gray-400 cursor-help" />
+            <span className="absolute left-0 bottom-full mb-2 hidden group-hover:block w-48 p-2 bg-gray-900 text-white text-xs rounded shadow-lg z-10">
+              {tooltip}
+            </span>
+          </div>
         )}
       </label>
       <input

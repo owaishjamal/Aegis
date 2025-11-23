@@ -107,7 +107,7 @@ export default function AIChat({ consent }: AIChatProps) {
       if (consent.location) used.push('location information');
       if (consent.behavior) used.push('behavioral history');
       
-      return `We use the following data categories for decision-making:\n\n${used.length > 0 ? used.map((d, i) => `✓ ${d}`).join('\n') : 'No data categories enabled'}\n\nYou can control which data we use in the Consent Center. Your privacy is important to us!`;
+      return `We use the following data categories for decision-making:\n\n${used.length > 0 ? used.map((d) => `✓ ${d}`).join('\n') : 'No data categories enabled'}\n\nYou can control which data we use in the Consent Center. Your privacy is important to us!`;
     }
 
     // Profile explanation

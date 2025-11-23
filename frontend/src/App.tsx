@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link, useLocation, Navigate } from 'react-router-dom';
-import { Bell, Shield, TrendingUp, LogOut, User } from 'lucide-react';
+import { Bell, Shield, TrendingUp, LogOut } from 'lucide-react';
 import DecisionExplorer from './pages/DecisionExplorer';
 import WhatIfSimulator from './pages/WhatIfSimulator';
 import ConsentCenter from './pages/ConsentCenter';
@@ -15,7 +15,6 @@ import { getLatestConsent, getCurrentUser, onAuthStateChange, signOut } from './
 import { computeTrustIndex, scoreProfile, computeFairnessSnapshot } from './lib/scoring';
 import type { Profile, Consent } from './lib/scoring';
 
-const DEMO_USER = 'demo';
 const DEFAULT_PROFILE: Profile = {
   income: 60000,
   debt: 200000,

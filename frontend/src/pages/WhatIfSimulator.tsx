@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Sliders, TrendingUp, TrendingDown, Lightbulb, ArrowRight } from 'lucide-react';
-import { scoreProfile, computeContributions, buildNarrative } from '../lib/scoring';
+import { scoreProfile, computeContributions } from '../lib/scoring';
 import { logAuditEvent } from '../lib/supabase';
 import type { Profile, Consent } from '../lib/scoring';
 

@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { computeFairnessSnapshot, scoreProfile } from '../lib/scoring';
+import { computeFairnessSnapshot } from '../lib/scoring';
 import { logAuditEvent } from '../lib/supabase';
 import type { Profile, Consent } from '../lib/scoring';
 

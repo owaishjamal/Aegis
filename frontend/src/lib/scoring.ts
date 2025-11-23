@@ -257,7 +257,6 @@ export function buildNarrative(
   }
   
   if (top2.length > 0) {
-    const mainFactor = factorNames[0];
     const secondaryFactor = top2[0].contribution > 0 ? 'positive' : 'negative';
     narrative += `The most influential ${secondaryFactor === 'negative' ? 'negative' : 'positive'} factor${top2.length > 1 ? 's' : ''} ${top2.length > 1 ? 'were' : 'was'} ${factorNames.join(' and ')}. `;
   }

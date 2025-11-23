@@ -16,7 +16,7 @@ export default function Login() {
     setLoading(true);
 
     try {
-      const { data, error } = await signIn(email, password);
+      const { error } = await signIn(email, password);
       
       if (error) {
         // More detailed error messages
